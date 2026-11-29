@@ -83,7 +83,7 @@ class ElementalSwitchTabsExtension extends Extension
                 ),
             ],
         );
-        if ($controller && $controller instanceof ElementalAreaController) {
+        if ($controller instanceof Controller && $controller instanceof ElementalAreaController) {
             $fields->addFieldsToTab(
                 'Root.Main',
                 [
@@ -146,7 +146,7 @@ class ElementalSwitchTabsExtension extends Extension
                 $pageTitle = $page->MenuTitle;
             }
 
-            if (!($controller && $controller instanceof CMSPageEditController)) {
+            if (!$controller instanceof Controller || !$controller instanceof CMSPageEditController) {
                 $fields->addFieldsToTab(
                     'Root.Main',
                     [
