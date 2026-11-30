@@ -143,7 +143,7 @@ class ElementalSwitchTabsExtension extends Extension
             $page = $owner->getPage();
             $pageTitle = 'Page not found';
             if ($page) {
-                $pageTitle = $page->MenuTitle;
+                $pageTitle = htmlspecialchars((string) $page->MenuTitle);
             }
 
             if (!$controller instanceof Controller || !$controller instanceof CMSPageEditController) {
