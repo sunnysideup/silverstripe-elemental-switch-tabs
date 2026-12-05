@@ -8,13 +8,18 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/elemental-switch-tabs/d/monthly)](https://packagist.org/packages/sunnysideup/elemental-switch-tabs)
 
 
-## Documentation
+## TL;DR
 
+Use like this:
 
+```php
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/elemental-switch-tabs/classes.xhtml)
+public function getCMSFields()
+{
+    $fields = parent::getCMSFields();
+    $fields->addFieldToTab('Root.Main', $this->getLinksField('MyOtherTab', 'Please open MyOtherTab for more content editings'));
+}
+```
 
 
 ## Requirements
